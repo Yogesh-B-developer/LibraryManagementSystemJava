@@ -1,0 +1,14 @@
+# Java compiled files
+*.class
+bin/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
